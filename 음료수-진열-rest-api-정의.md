@@ -17,6 +17,7 @@ Response body:
 [...,
   {
      "position" : 1,
+     "drinkid : 1,
      "status" : AVAILABLE | SOLD_OUT,
      "name" : 콜라,
      "price" : 3000,
