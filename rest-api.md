@@ -16,11 +16,11 @@ Response Code: 200
 Response body:
 [...,
   {
-     "position" : 1,
-     "drinkid : "60c2b6f64b62786f59a003cd",
-     "status" : AVAILABLE | SOLD_OUT,
-     "name" : 콜라,
-     "price" : 3000,
+      "drinkid": "62beeea1f663f938468eca58",
+      "position": 1,
+      "status": "AVAILABLE",
+      "name": "콜라",
+      "price": 2000
   }
 ]
 ```
