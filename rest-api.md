@@ -16,7 +16,7 @@ Response Code: 200
 Response body:
 [...,
   {
-      "drinkid": "62beeea1f663f938468eca58",
+      "drinkId": "62beeea1f663f938468eca58",
       "position": 1,
       "status": "AVAILABLE",
       "name": "콜라",
