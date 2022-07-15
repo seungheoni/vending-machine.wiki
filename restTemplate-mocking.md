@@ -17,7 +17,6 @@
 ```
 
 - mocking
-  - mocking 할떄는 ArgumentMatcher 메서드로만 사용해서 모킹해야한다. 실제 코드를 넣으면 안됌
 ```java
    JSONObject jsonObject = ExternalAgentFixture.fileRead("C:/dev/project/ISAVER_TMS/external_agent/src/test/resources/vurix_api_response_json/api_login_success_response.json");
     when(restTemplate.exchange(
@@ -29,7 +28,7 @@
 
 ```
 
-타이트한 정책일떄
+- 타이트한 정책일떄
 ```java
    JSONObject jsonObject = ExternalAgentFixture.fileRead("C:/dev/project/ISAVER_TMS/external_agent/src/test/resources/vurix_api_response_json/api_login_success_response.json");
         when(restTemplate.exchange(
@@ -41,7 +40,7 @@
 
 ```
 
- 느슨한 정책일떄
+- 느슨한 정책일떄
 ```java
 
 
