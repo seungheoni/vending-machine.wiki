@@ -10,7 +10,7 @@
 
 `./gradlew clean generateOpenApiDocs`
 
-3. openApi를 gradle 제어
+3. openApi 작동방식을 gradle로 설정
 ```gradle
 
 openApi {
