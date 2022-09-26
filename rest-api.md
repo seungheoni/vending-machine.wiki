@@ -3,16 +3,18 @@
 <details>
 <summary>진열할 상품 정보를 불러온다. </summary>
 
+### Schema
 ```http
-url : /drinks/display
-methods : GET
-Content-type : application/json
+url: /drinks/display
+methods: GET
+Content-type: application/json
 ```
 
-
+### Response
+```http
+code: 200
+```
 ```jsonc
-Response Code: 200
-Response body:
 [...,
   {
       "drinkId": "62beeea1f663f938468eca58",
