@@ -7,6 +7,7 @@
 3. 응답 클래스에 기본 생성자 명시를 해주면 해결!! `@NoArgsConstructor(force = true, access = AccessLevel.PRIVATE)`
 
 ### 참고
+- https://velog.io/@park2348190/Jackson-ObjectMapper%EC%97%90%EC%84%9C-%EA%B8%B0%EB%B3%B8-%EC%83%9D%EC%84%B1%EC%9E%90-%EC%97%86%EC%9D%B4-Deserialization-%ED%95%98%EA%B8%B0
 - https://da-nyee.github.io/posts/woowacourse-why-the-default-constructor-is-needed/
 - https://velog.io/@jin942002/jackson-%EA%B3%BC-no-argument-constructor
 
