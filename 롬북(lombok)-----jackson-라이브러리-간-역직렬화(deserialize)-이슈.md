@@ -16,3 +16,4 @@ Type definition error: [simple type, class com.example.error.SimpleFieldError]; 
 org.springframework.core.codec.CodecException: Type definition error: [simple type, class com.example.error.SimpleFieldError]; nested exception is com.fasterxml.jackson.databind.exc.InvalidDefinitionException: Cannot construct instance of com.example.error.SimpleFieldError (no Creators, like default constructor, exist): cannot deserialize from Object value (no delegate- or property-based Creator)
  at [Source: (io.netty.buffer.ByteBufInputStream); line: 1, column: 61] (through reference chain: com.example.error.ErrorBody["fields"]->java.util.ArrayList[0])
 ```
+![image](https://user-images.githubusercontent.com/32861341/198825820-103a57ee-c6ff-4d05-86f2-50f03735860d.png)
