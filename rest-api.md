@@ -57,3 +57,34 @@ status: created
 ```
 
 </details>
+
+## 거스름돈 반환
+<details>
+<summary>거스름돈을 반환한다.</summary>
+
+### Schema
+```http
+url: /cash/change
+methods: PUT
+content-type: application/json
+```
+### Response
+```http
+code: 200
+```
+
+```jsonc
+{
+      "amount":  거스름돈 반환 금액
+}
+```
+```http
+code: 404
+```
+```jsonc
+{
+ "timeStamp": "발생시간",
+ "message": "잔액이 없습니다."
+}
+```
+</details>
