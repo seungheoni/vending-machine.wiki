@@ -88,3 +88,46 @@ code: 404
 }
 ```
 </details>
+
+## 음료수 구매
+<details>
+<summary>음료수를 구매한다.</summary>
+
+### Schema
+```http
+url: /purchases/drink
+methods: POST
+content-type: application-json
+```
+### Request
+```jsonc
+{
+  "drinkCode": "음료 물류 코드"
+}
+```
+### Response
+```http
+code: 204
+```
+```jsonc
+no body
+```
+```http
+code: 404
+```
+```jsonc
+{
+ "timeStamp": "발생시간",
+ "message": "음료수가 존재하지 않습니다."
+}
+```
+```http
+code: 400
+```
+```jsonc
+{
+ "timeStamp": "발생시간",
+ "message": "해당 제품은 품절입니다."
+}
+```
+</details>
